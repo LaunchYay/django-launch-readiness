@@ -1,0 +1,37 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "django-launch-readiness"
+dynamic = ["version"]
+description = "Is this Django site ready for visitors? Checks its settings and its pages as they are served, before and after it goes live."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "LaunchYay", email = "directory@launchyay.com" }]
+requires-python = ">=3.9"
+dependencies = ["Django>=4.2"]
+keywords = ["django", "checks", "deployment", "seo", "noindex", "launch"]
+classifiers = [
+    "Environment :: Web Environment",
+    "Framework :: Django",
+    "Framework :: Django :: 4.2",
+    "Framework :: Django :: 5.2",
+    "Framework :: Django :: 6.0",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Topic :: Internet :: WWW/HTTP :: Site Management",
+]
+
+[project.urls]
+Homepage = "https://launchyay.com/check"
+Documentation = "https://github.com/LaunchYay/django-launch-readiness#readme"
+Source = "https://github.com/LaunchYay/django-launch-readiness"
+Issues = "https://github.com/LaunchYay/django-launch-readiness/issues"
+
+[tool.hatch.version]
+path = "django_launch_readiness/__init__.py"
+
+[tool.hatch.build.targets.sdist]
+include = ["django_launch_readiness", "tests", "README.md", "LICENSE"]
