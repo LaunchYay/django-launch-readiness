@@ -15,7 +15,7 @@ INSTALLED_APPS = [
 ]
 ```
 
-Django 4.2 or later, Python 3.9 or later. It has no models, no URLs and no other packages, so there is nothing to migrate.
+Django 4.2 or later, Python 3.10 or later. It has no models, no URLs and no other packages, so there is nothing to migrate.
 
 ## Your pages
 
