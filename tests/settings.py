@@ -1,0 +1,11 @@
+SECRET_KEY = "only-for-the-tests"
+DEBUG = True
+ALLOWED_HOSTS = []
+ROOT_URLCONF = "tests.urls"
+DATABASES = {"default": {"ENGINE": "django.db.backends.sqlite3", "NAME": ":memory:"}}
+INSTALLED_APPS = ["django.contrib.contenttypes", "django.contrib.sites", "django.contrib.staticfiles", "django_launch_readiness"]
+STATIC_URL = "/static/"
+SITE_ID = 1
+USE_TZ = True
+TEMPLATES = [{"BACKEND": "django.template.backends.django.DjangoTemplates", "DIRS": [], "APP_DIRS": True}]
+DEFAULT_AUTO_FIELD = "django.db.models.BigAutoField"
