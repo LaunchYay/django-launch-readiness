@@ -5,7 +5,7 @@ Django's `check --deploy` looks after security. This app looks after the rest of
 ## Install
 
 ```bash
-pip install git+https://github.com/LaunchYay/django-launch-readiness.git
+pip install django-launch-readiness
 ```
 
 ```python
